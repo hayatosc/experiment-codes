@@ -1,9 +1,6 @@
 name: signate-lr-ensemble
 
 on:
-  push:
-    branches:
-      - chatgpt-signate-lr-ensemble-20260821
   pull_request:
     branches:
       - main
